@@ -1,0 +1,147 @@
+/* Body styling */
+body {
+    padding: 20px !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    background-color: #06595c !important; /* Soft background */
+    color: #fff !important;
+  }
+  .navbar-brand{
+    color: #A1cca6 !important;
+  }
+  .nav-link{
+    color: #A1cca6 !important;
+    font-size: large !important;
+  }
+  /* Headings styling */
+  h2, h3 {
+    font-family: 'Arial Black', Gadget, sans-serif !important;
+    color: #A1cca6 !important; /* Headings color */
+    text-align: center !important;
+    margin-bottom: 15px !important;
+  }
+  
+  /* Inputs */
+  input {
+    margin: 5px 0 !important;
+    font-size: 1rem !important;
+    border-radius: 5px !important;
+    border: none !important;
+    padding: 8px !important;
+    width: 100% !important;
+  }
+  
+  /* Buttons common styling */
+  button {
+    padding: 10px 15px !important;
+    border-radius: 8px !important;
+    font-size: 1rem !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    transition: all 0.4s ease !important;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2) !important;
+    border: none !important;
+    background: linear-gradient(45deg, #097c87, #A1cca6) !important;
+    color: #fff !important;
+    position: relative !important;
+    overflow: hidden !important;
+  }
+  
+  /* Button hover animation */
+  button:hover {
+    transform: translateY(-3px) scale(1.05) !important;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3) !important;
+    background: linear-gradient(45deg, #A1cca6, #097c87) !important;
+  }
+  
+  /* Task cards */
+  .task-div {
+    border: none !important;
+    padding: 15px !important;
+    margin: 10px 0 !important;
+    border-radius: 10px !important;
+    background: linear-gradient(135deg, #097c87, #A1cca6) !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3) !important;
+    cursor: grab !important;
+    transition: all 0.3s ease !important;
+    color: #fff !important;
+  }
+  
+  /* Task card hover */
+  .task-div:hover {
+    transform: scale(1.03) !important;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.4) !important;
+  }
+  
+  /* Task card buttons */
+  .task-div button {
+    margin-right: 5px !important;
+    font-size: 0.85rem !important;
+    border-radius: 6px !important;
+    transition: all 0.3s ease !important;
+    color: #fff !important;
+  }
+  .task-div .moveBtn {
+    background: linear-gradient(45deg, #097c87, #A1cca6) !important;
+  }
+  .task-div .moveBtn:hover {
+    background: linear-gradient(45deg, #A1cca6, #097c87) !important;
+    transform: scale(1.05) !important;
+  }
+  .task-div .deleteBtn {
+    background: linear-gradient(45deg, #f44336, #e57373) !important;
+  }
+  .task-div .deleteBtn:hover {
+    background: linear-gradient(45deg, #e57373, #f44336) !important;
+    transform: scale(1.05) !important;
+  }
+  
+  /* Columns */
+  
+  /* Columns */
+  .column {
+    width: 30% !important; /* Default for large screens */
+    min-height: 300px !important;
+    border-radius: 10px !important;
+    padding: 15px !important;
+    background-color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important;
+  }
+  /* Column titles */
+  .column h3 {
+    text-align: center !important;
+    color: #097c87 !important;
+    margin-bottom: 10px !important;
+    font-family: 'Arial Black', Gadget, sans-serif !important;
+  }
+  
+  /* Board layout */
+  #board {
+    display: flex !important;
+    justify-content: space-between !important;
+    margin-top: 30px !important;
+    flex-wrap: wrap !important; /* Responsive */
+    gap: 20px !important; /* Space between columns */
+  }
+  /* Image inside task */
+  .task-div img {
+    display: block !important;
+    margin-top: 10px !important;
+    border-radius: 5px !important;
+    width: 100% !important; /* Same size for all images */
+    height: 150px !important;
+    object-fit: cover !important;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3) !important;
+  }
+  /* Medium screens (tablet) */
+  @media (max-width: 992px) {
+    .column {
+      width: 48% !important; /* 2 columns per row */
+    }
+  }
+  
+  /* Small screens (mobile) */
+  @media (max-width: 600px) {
+    .column {
+      width: 100% !important; /* 1 column per row */
+    }
+  }

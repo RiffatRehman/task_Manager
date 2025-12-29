@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trello Task App</title>
+  <link rel="stylesheet" href="./style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!--  Header -->
+
+<!-- Light Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="#"><img src="./images/logo-removebg-preview.png" style="width: 100px;" alt="logo"></a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto p-5">  
+        <li class="nav-item active">
+          <a class="nav-link" href="#">Home <span class="sr-only"></span></a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+  
+  <!-- =====================
+       Register Form
+  ===================== -->
+  <h2>Register</h2>
+  <input type="email" id="regEmail" placeholder="Email" class="form-control">
+  <input type="password" id="regPass" placeholder="Password" class="form-control">
+  <button id="registerBtn" class="btn btn-primary mt-2">Register</button>
+
+  <!-- =====================
+       Login Form
+  ===================== -->
+  <h2>Login</h2>
+  <input type="email" id="loginEmail" placeholder="Email" class="form-control">
+  <input type="password" id="loginPass" placeholder="Password" class="form-control">
+  <button id="loginBtn" class="btn btn-success mt-2">Login</button>
+
+  <!-- =====================
+       Add Task Form
+  ===================== -->
+  <h2>Add Task</h2>
+  <input type="text" id="taskTitle" placeholder="Title" class="form-control">
+  <input type="text" id="taskDesc" placeholder="Description" class="form-control">
+  <input type="text" id="taskAssign" placeholder="Assign To" class="form-control">
+  <input type="file" id="taskImage" class="form-control">
+  <button id="addTaskBtn" class="btn btn-warning mt-2">Add Task</button>
+
+  <!-- =====================
+       Task Board
+  ===================== -->
+  <h2>Task Board</h2>
+  <div id="board">
+    <div class="column" id="todoColumn" data-status="To Do">
+      <h3>To Do</h3>
+      <div id="todoTasks"></div>
+    </div>
+    <div class="column" id="inProgressColumn" data-status="In Progress">
+      <h3>In Progress</h3>
+      <div id="inProgressTasks"></div>
+    </div>
+    <div class="column" id="doneColumn" data-status="Done">
+      <h3>Done</h3>
+      <div id="doneTasks"></div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
